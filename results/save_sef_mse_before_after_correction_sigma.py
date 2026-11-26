@@ -61,7 +61,7 @@ dataset = {
         "n_seeds_per_sigma": n_seeds_per_sigma,
         "total_signals": total_signals,
         "f_full": f_full,
-        "f_int": f_int,
+        "f_int": f_int,np
         "sigma_x_per_run": np.zeros(total_signals),
     },
     "original": {

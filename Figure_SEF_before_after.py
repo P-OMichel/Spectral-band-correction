@@ -1,3 +1,7 @@
+'''
+Evaluate reconstruction of PSD and correction of Spectral Edge frequency (SEF)
+'''
+
 import matplotlib.pyplot as plt
 import numpy as np
 from scipy.ndimage import binary_dilation
@@ -69,7 +73,7 @@ for k, f_val in enumerate(factors):
     t_k, y_k = get_mixed_OU_signals(
         T, dt, lbda_list, omega_list, sigma_list, current_factors
     )
-    f_full, t_full, spectro_full = spectrogram(y_k, fs, nfft_factor=2)
+    f_full, t_full, spectro_full = spectrogram(y_k, fs, nfft_factor=2)[:3]
 
     psd_full_orig = np.mean(spectro_full, axis=1)
     sef_orig_list.append(compute_sef95(f_full, psd_full_orig))

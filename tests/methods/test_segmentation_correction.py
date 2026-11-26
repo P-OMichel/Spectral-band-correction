@@ -1,5 +1,5 @@
 '''
-File to test the funcitons of segmentation and correction of ketamine spectral signature.
+File to test the functions of segmentation and correction of ketamine spectral signature.
 '''
 
 import numpy as np

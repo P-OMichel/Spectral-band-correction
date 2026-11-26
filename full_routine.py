@@ -529,7 +529,7 @@ factor_list = [1, 1, 1]
 t, y = get_mixed_OU_signals(T, dt, lbda_list, omega_list, sigma_list, factor_list)
 
 # ---  Compute spectrogram
-f_spectro, t_spectro, spectro = spectrogram(y, fs, nfft_factor=2)
+f_spectro, t_spectro, spectro = spectrogram(y, fs, nfft_factor=2)[:3]
 psd = np.mean(spectro, axis = -1)
 f_emp = f_spectro
 psd_emp = psd

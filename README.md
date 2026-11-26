@@ -7,7 +7,7 @@ A signal processing repository designed to detect and correct localized transien
 
 In time-frequency representations (such as spectrograms), some frequency waves can have unwanted localized transient bursts that appear as high-intensity "blobs" that contaminate specific frequency bands. This method isolates and corrects these local artifacts without distorting the underlying, uncontaminated signal dynamics.
 
-![Segmentation-correction](Image/introduction.png)
+![Segmentation-correction](Image/Introduction.png)
 
 ### Primary Clinical Use Case: Ketamine Anesthesia
 The primary motivation for this project is to assist in monitoring the depth of anesthesia when **ketamine** is administered. 
